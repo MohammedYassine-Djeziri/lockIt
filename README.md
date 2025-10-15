@@ -164,4 +164,3 @@ MIT
 
 ---
 
-**Questions?** Read the documentation files or ask the team!
