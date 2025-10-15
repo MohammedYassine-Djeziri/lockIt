@@ -2,6 +2,69 @@
 
 A secure Electron desktop application built with React, TypeScript, and PostgreSQL.
 
+
+## 💻 Development
+
+```bash
+# Development with hot reload
+npm run dev
+
+# Build for production
+npm run build
+
+# Create installer (Windows)
+npm run dist:win
+
+# Database commands
+npx prisma migrate dev --name migration_name
+npx prisma studio              # Open database GUI
+npx prisma generate            # Regenerate Prisma Client
+```
+
+## 🤝 Contributing
+
+### ⚠️ Important: Work on the `dev` Branch!
+
+**All development work should be done on the `dev` branch, NOT on `main`.**
+
+#### First Time Setup
+
+```bash
+# Clone the repository
+git clone <your-repo-url>
+cd lockit
+
+# Switch to dev branch
+git checkout dev
+
+# Install dependencies
+npm install
+```
+
+#### Daily Workflow
+
+```bash
+# Make sure you're on dev branch
+git checkout dev
+
+# Pull latest changes
+git pull origin dev
+
+# Make your changes, then commit
+git add .
+git commit -m "Description of your changes"
+
+# Push to dev branch
+git push origin dev
+```
+
+#### Branch Rules
+
+- **`main`** - Production-ready code only. Do NOT push directly to main!
+- **`dev`** - Active development happens here. Always work on this branch.
+- Merge to `main` only after thorough testing and team review.
+
+
 ## 🚀 Quick Start
 
 ```bash
@@ -77,25 +140,6 @@ React UI → Preload (IPC Bridge) → Handlers → Controllers → Database
 
 See [DIAGRAMS.md](./DIAGRAMS.md) for visual flow.
 
-## 💻 Development
-
-```bash
-# Development with hot reload
-npm run dev
-
-# Build for production
-npm run build
-
-# Create installer (Windows)
-npm run dist:win
-
-# Database commands
-npx prisma migrate dev --name migration_name
-npx prisma studio              # Open database GUI
-npx prisma generate            # Regenerate Prisma Client
-```
-
-## 🤝 Contributing
 
 ### Adding a New Feature
 
